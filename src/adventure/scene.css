@@ -1,0 +1,678 @@
+.quest-stage {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: size;
+  background: #805da0;
+  --choice: min(10.3cqw, 23cqh);
+}
+.q-scenery,
+.q-mist,
+.q-breeze,
+.q-puzzle,
+.q-glimmers,
+.q-garland {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.q-scenery {
+  z-index: -2;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  --h: max(108cqh, 56.25cqw);
+  height: var(--h);
+  top: calc(61cqh - var(--h) * 0.58);
+}
+.qs-sky .q-scenery {
+  top: calc(60cqh - var(--h) * 0.475);
+  height: max(132cqh, 56.25cqw);
+  top: calc(60cqh - max(132cqh, 56.25cqw) * 0.475);
+}
+.qs-trail .q-scenery {
+  top: calc(71cqh - var(--h) * 0.71);
+}
+.qs-moon .q-scenery {
+  top: calc(68cqh - var(--h) * 0.634);
+}
+.qs-picnic .q-scenery {
+  top: calc(71cqh - var(--h) * 0.7);
+}
+.qs-bloom .q-scenery {
+  top: calc(66cqh - var(--h) * 0.66);
+}
+.q-token {
+  display: block;
+  flex: none;
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: 300% 300%;
+  pointer-events: none;
+  object-fit: contain;
+}
+.q-token.q-prop,
+.q-choice,
+.q-friend,
+.q-hero {
+  position: absolute;
+  transform-origin: 50% 90%;
+  transition:
+    left 0.95s ease-in-out,
+    top 0.8s ease-in-out,
+    opacity 0.6s;
+  translate: -50% -50%;
+}
+.q-token.q-prop {
+  filter: drop-shadow(0 4px 5px #48242650);
+}
+.q-friend {
+  z-index: 3;
+  translate: -50% -87%;
+  max-width: 46cqh;
+  aspect-ratio: 1;
+}
+.q-hero {
+  z-index: 2;
+  translate: -50% -95%;
+  height: min(58cqh, 44cqw);
+  aspect-ratio: 2/3;
+  pointer-events: none;
+}
+.q-hero .stage-frame {
+  background: none !important;
+  overflow: visible;
+  filter: drop-shadow(0 6px 4px #4a153136);
+}
+.q-hero .stage-frame .figure {
+  height: 100% !important;
+  top: 0 !important;
+}
+.q-shadow {
+  position: absolute;
+  inset: auto 5% 2%;
+  height: 10%;
+  background: radial-gradient(ellipse closest-side, #35202777, transparent);
+  pointer-events: none;
+}
+.q-friend .q-shadow {
+  bottom: 8%;
+  height: 16%;
+}
+.q-friend .animal {
+  filter: drop-shadow(0 3px 2px #5526363d);
+}
+.q-friend button {
+  position: absolute;
+  inset: 0;
+}
+.q-thought {
+  position: absolute;
+  bottom: 92%;
+  left: 50%;
+  translate: -50% 0;
+  display: grid;
+  place-items: center;
+  background: #fffbee;
+  border: 3px solid white;
+  border-radius: 50%;
+  width: min(7.5cqw, 15cqh);
+  min-width: 32px;
+  box-shadow:
+    0 4px 0 #97572845,
+    0 5px 10px #63384933;
+  aspect-ratio: 1;
+  color: #97336a;
+  pointer-events: none;
+  font: 900 min(4cqw, 10cqh) Fraunces;
+}
+.q-thought::after,
+.q-order::after {
+  content: "";
+  position: absolute;
+  width: 18%;
+  height: 18%;
+  left: 43%;
+  bottom: -8%;
+  rotate: 45deg;
+  background: #fffcf2;
+}
+.q-thought .i-heart {
+  fill: #ff6581;
+  width: 72%;
+  height: 72%;
+  color: #c82f5d;
+}
+.q-thought .q-token {
+  width: 85%;
+}
+.q-bridge,
+.q-magic-arch {
+  position: absolute;
+  width: 50%;
+  height: 31%;
+  left: 25%;
+  bottom: 30%;
+  filter: drop-shadow(0 6px 4px #63331f40);
+  pointer-events: none;
+  overflow: visible;
+}
+.q-bridge {
+  top: 40%;
+  height: auto;
+  width: 51%;
+  left: 25%;
+  transform: translateY(calc(21cqh - 10.2cqw));
+}
+.q-magic-arch {
+  height: auto;
+  bottom: calc(40cqh - 3cqw);
+  filter: drop-shadow(0 0 10px #fffbb3);
+}
+.q-current {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(#32d8ec, #1499c2);
+  opacity: 0.63;
+  transition: height 0.5s;
+  pointer-events: none;
+}
+.q-current svg {
+  position: absolute;
+  left: -100%;
+  bottom: 99%;
+  width: 200%;
+  height: 7cqh;
+  animation: q-flow 6.4s linear infinite;
+}
+.q-ferry {
+  position: absolute;
+  left: 32%;
+  top: 63%;
+  translate: -50% -45%;
+  width: 19%;
+  transition: left 2s;
+  animation: q-bob 3.5s ease-in-out infinite;
+}
+.q-ferry.across {
+  left: 28%;
+}
+.q-ferry[data-built="0"] {
+  opacity: 0.32;
+  filter: brightness(2);
+}
+.q-ferry[data-built="3"] {
+  left: 72%;
+}
+.q-ferry .q-sail {
+  width: 81%;
+  position: absolute;
+  bottom: 52%;
+  left: 18%;
+}
+.q-ferry .q-lumber {
+  width: 32%;
+  position: absolute;
+  bottom: 42%;
+  left: 12%;
+}
+.q-breeze > span {
+  position: absolute;
+  border-radius: 100%;
+  background: white;
+  width: 22%;
+  height: 1.1%;
+  filter: blur(2px);
+  right: -45%;
+  box-shadow:
+    11cqw 8px white,
+    6cqw -11px white;
+  animation: q-breeze 3.1s ease-in-out infinite;
+}
+.q-tracks {
+  opacity: 0.33;
+  rotate: 42deg;
+  transition: opacity 0.5s;
+}
+.q-tracks.lit,
+.q-token.q-marks {
+  opacity: 1;
+  filter: brightness(2) drop-shadow(0 0 5px white);
+}
+.q-token.q-feather,
+.q-token.q-lantern,
+.q-day {
+  filter: drop-shadow(0 0 17px #fff582);
+  animation: q-bob 2.6s infinite ease-in-out;
+}
+.q-friend.q-hidden-kitten {
+  opacity: 0.08;
+  pointer-events: none;
+}
+.q-mist {
+  pointer-events: none;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 55% 35% at 77% 36%, #c6d1ff 5%, #9dacec5e 74%, transparent),
+    linear-gradient(168deg, #b4d3f900, #c4c7f7 69%, #7381ce40);
+  transition: opacity 0.8s;
+}
+.q-friend.q-homecoming {
+  transition:
+    left 1.45s ease-in-out,
+    top 1.45s ease;
+  animation: q-homecoming 0.4s ease-in-out 4;
+}
+.q-friend.q-flight {
+  transition: left 2s ease-in-out;
+  animation: q-flight 2s ease-in-out;
+}
+.q-basket.open {
+  rotate: -8deg;
+}
+.q-treat {
+  z-index: 4;
+  animation: q-appear 0.55s ease both;
+}
+.q-drop {
+  animation: q-drop 1.6s linear infinite;
+}
+.q-stem {
+  position: absolute;
+  bottom: 32%;
+  translate: -50% 0;
+  width: 0.8%;
+  background: linear-gradient(90deg, #396847, #82c358);
+  border-radius: 50%;
+  transform-origin: center bottom;
+  animation: q-grow 0.84s both;
+}
+.q-stem::before {
+  content: "";
+  position: absolute;
+  right: 25%;
+  bottom: 10%;
+  width: 500%;
+  height: 3.2cqw;
+  border-radius: 3% 90%;
+  background: linear-gradient(45deg, #bce977, #23734a);
+}
+.q-stem .q-token {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  translate: -50% -50%;
+  width: 12cqw;
+  filter: drop-shadow(0 0 8px #fff67f);
+}
+.q-puzzle {
+  z-index: 5;
+}
+.q-choice {
+  --edge: #bb6a3c;
+  z-index: 4;
+  position: absolute;
+  width: var(--choice);
+  min-width: 48px;
+  aspect-ratio: 1;
+  pointer-events: auto;
+  isolation: isolate;
+  background: radial-gradient(circle at 50% 72%, #fff1b1, #fffef2 70%);
+  border: min(0.42cqw, 5px) solid #fff9e9;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 3px #eab45d,
+    0 5px 0 3px var(--edge),
+    0 9px 15px #35133f4d;
+  animation: q-pop 0.35s both;
+}
+.q-choice:disabled {
+  pointer-events: none;
+}
+.q-choice .q-token {
+  width: 91%;
+  transition: scale 0.2s;
+  filter: drop-shadow(0 2px 1px #63343342);
+}
+.q-choice:hover .q-token {
+  scale: 1.08;
+}
+.q-choice.right {
+  outline: 4px solid #fff3a2;
+  outline-offset: 4px;
+  animation: q-shine 1s ease-in-out infinite;
+}
+.q-choice.no {
+  animation: q-no 0.44s ease;
+  filter: grayscale(0.9);
+  opacity: 0.69;
+}
+.q-order {
+  width: calc(var(--choice) * 0.84);
+  border-radius: 34%;
+  box-shadow:
+    0 4px 0 1px #82533844,
+    0 8px 12px #36184326;
+  background: #fffdf3;
+}
+.q-puzzle.trail .q-choice,
+.q-puzzle.moon .q-choice {
+  width: calc(var(--choice) * 1.08);
+  box-shadow:
+    0 0 14px #fff,
+    0 0 25px #ffdb75,
+    inset 0 0 20px #fff7aa66;
+  background: radial-gradient(#fff9b377, #fff9b325);
+  border: 2px dashed #fffacf;
+}
+.q-puzzle.trail .q-choice .q-token,
+.q-puzzle.moon .q-choice .q-token {
+  width: 107%;
+  filter: drop-shadow(0 0 8px #fff7dd);
+}
+.q-puzzle.moon .q-choice:not(.right) .q-token {
+  filter: drop-shadow(0 0 8px #ffe49d) saturate(0.67) brightness(0.88);
+}
+.q-puzzle.bloom .q-choice,
+.q-puzzle.picnic .q-choice {
+  width: calc(var(--choice) * 0.79);
+}
+.q-puzzle.sky .q-choice {
+  box-shadow: none;
+  border-color: #fff5c8;
+  background: radial-gradient(#fff, #fff9e678 74%);
+  border-width: 2px;
+}
+.q-puzzle.sky .q-cloud-bed {
+  position: absolute;
+  width: 157%;
+  left: -28%;
+  bottom: -47%;
+  z-index: -1;
+}
+.q-puzzle.sky .hidden .q-cloud-bed {
+  bottom: -33%;
+}
+.q-question {
+  font: 900 min(8cqw, 13cqh) Fraunces;
+  color: #4f4083;
+  text-shadow: 0 3px white;
+}
+.q-look {
+  position: absolute;
+  top: 4%;
+  right: 3%;
+  background: #fff7de;
+  border-radius: 30px;
+  padding: 8px 15px;
+  min-height: 42px;
+  font-weight: 1000;
+  pointer-events: auto;
+  box-shadow: 0 3px 0 #79476153;
+}
+.q-glimmers {
+  z-index: 3;
+}
+.q-glimmers i {
+  position: absolute;
+  aspect-ratio: 0.9;
+  clip-path: polygon(50% 0, 64% 36%, 100% 50%, 65% 64%, 50% 100%, 36% 64%, 0 50%, 35% 36%);
+  background: #fff9c3;
+  animation: q-glow 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 3px #ffcc2b);
+}
+.q-glimmers.celebrate i {
+  scale: 1.75;
+}
+.q-reaction {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  top: 7%;
+  font:
+    850 clamp(17px, 2.5cqw, 40px)/1.15 Fraunces,
+    serif;
+  border-radius: 120px;
+  border: 3px solid #ffffdf;
+  padding: 0.25em 0.84em;
+  display: flex;
+  align-items: center;
+  gap: 0.26em;
+  background: #fff9e9;
+  color: #62309d;
+  box-shadow:
+    0 6px 0 #c5987b5c,
+    0 8px 30px #71335436;
+  animation: q-appear 0.5s both;
+  z-index: 6;
+  white-space: nowrap;
+}
+.q-reaction.big {
+  color: #783216;
+  background: linear-gradient(#fff2a7, #ffc74f);
+}
+@keyframes q-flow {
+  to {
+    transform: translateX(50%);
+  }
+}
+@keyframes q-breeze {
+  to {
+    transform: translateX(-180cqw);
+  }
+}
+@keyframes q-drop {
+  0% {
+    transform: translateY(-5cqh);
+    opacity: 0;
+  }
+  22%,
+  65% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(22cqh);
+    opacity: 0;
+  }
+}
+@keyframes q-bob {
+  50% {
+    transform: translateY(-1.25cqh);
+  }
+}
+@keyframes q-appear {
+  0% {
+    scale: 0.48;
+    opacity: 0;
+  }
+  70% {
+    scale: 1.06;
+  }
+  100% {
+    scale: 1;
+    opacity: 1;
+  }
+}
+@keyframes q-pop {
+  from {
+    scale: 0.78;
+    opacity: 0.4;
+  }
+  to {
+    scale: 1;
+    opacity: 1;
+  }
+}
+@keyframes q-homecoming {
+  50% {
+    transform: translateY(-4cqh);
+  }
+}
+@keyframes q-flight {
+  45% {
+    transform: translateY(-22cqh);
+  }
+}
+@keyframes q-grow {
+  0% {
+    transform: scaleY(0);
+  }
+  75% {
+    transform: scaleY(1.06);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes q-glow {
+  0%,
+  100% {
+    opacity: 0.08;
+    transform: rotate(0) scale(0.44);
+  }
+  48% {
+    opacity: 1;
+    transform: rotate(90deg);
+  }
+}
+@keyframes q-shine {
+  50% {
+    box-shadow: 0 0 33px 13px #fff478;
+    scale: 1.075;
+  }
+}
+@keyframes q-no {
+  25%,
+  75% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+.q-puzzle .q-choice[data-drag] {
+  touch-action: none;
+  cursor: grab;
+}
+.q-choice[data-drag="moving"] {
+  z-index: 30;
+  transition: none;
+  animation: none !important;
+  cursor: grabbing;
+  box-shadow:
+    0 8px 25px #7034756c,
+    0 0 15px #fff;
+}
+.q-drop-zone,
+.q-picked {
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  z-index: 4;
+  position: absolute;
+  left: 50%;
+  top: 32%;
+  translate: -50% -50%;
+  width: min(12cqw, 27cqh);
+  min-width: 45px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.q-drop-zone {
+  opacity: 0;
+  background: #fff1cd87;
+  outline: 4px dashed #fff;
+  box-shadow: 0 0 20px #ffc242;
+  transition: opacity 0.2s;
+  color: #ff6e5c;
+}
+.quest-stage:has(.q-choice[data-drag="moving"]) .q-drop-zone {
+  opacity: 1;
+}
+.q-picked {
+  background: linear-gradient(#fffbee, #ffdb7c);
+  box-shadow:
+    0 0 14px 5px #fff2be,
+    0 6px 16px #72381959;
+  border: 3px solid #fff;
+  animation: q-dock-piece 0.43s ease-out both;
+}
+.q-picked .q-token {
+  width: 90%;
+}
+.q-picked .icon {
+  position: absolute;
+  bottom: -7%;
+  right: -7%;
+  background: #0578cc;
+  border-radius: 50%;
+  color: white;
+  border: 2px solid #fff;
+  height: 42%;
+  width: 42%;
+  padding: 5%;
+}
+.qs-trail .q-picked {
+  top: 69%;
+  left: 74%;
+  width: min(9cqw, 20cqh);
+}
+.qs-picnic .q-picked {
+  top: 62%;
+  left: 27%;
+  width: min(9cqw, 20cqh);
+}
+.qs-moon .q-picked {
+  top: 20%;
+  left: 50%;
+  width: min(8.5cqw, 18cqh);
+}
+.qs-sky .q-picked {
+  top: 28%;
+  width: min(8.5cqw, 18cqh);
+}
+.qs-trail .q-choice {
+  width: min(10.3cqw, 22cqh);
+}
+.qs-trail .q-choice.right,
+.qs-moon .q-choice.right {
+  background: radial-gradient(#fff4cb, #fff4ae80);
+}
+.qs-trail .q-friend {
+  max-width: 30cqh;
+}
+.q-friend.q-rescuer {
+  animation: q-appear 1s both;
+}
+.q-clock.rest .i-heart {
+  fill: #ff8cab;
+  stroke: #c93465;
+}
+.q-current {
+  background: linear-gradient(#32d8ec85, transparent 110%);
+  opacity: 0.57;
+  mask-image: linear-gradient(90deg, #000a, transparent 38% 62%, #000a);
+}
+.q-current svg {
+  bottom: calc(100% - 1px);
+  opacity: 0.72;
+}
+.q-current svg path {
+  stroke: none;
+}
+@keyframes q-dock-piece {
+  from {
+    transform: translateY(90%) scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}

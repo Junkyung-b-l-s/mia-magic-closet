@@ -1,0 +1,367 @@
+.answer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+}
+.activity > .answer-bar {
+  width: 65%;
+  margin-top: clamp(24px, 4.2svh, 48px);
+}
+.answer-bar .talk {
+  min-width: 0;
+  flex: 1;
+  padding-inline: 10px;
+  white-space: nowrap;
+}
+.answer-bar .talk:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.stop-listening {
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  color: #67507e;
+  background: #efe8fa;
+  flex: none;
+}
+.cue.transcribing,
+.practice-actions .cue.transcribing {
+  max-width: 100%;
+  line-height: 1.35;
+  font-size: clamp(19px, 2.3vw, 26px);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  font-weight: 950;
+  margin-top: 14px;
+}
+.live-words {
+  color: #166961;
+}
+.live-words > span {
+  white-space: normal;
+}
+.live-words > span:last-child,
+.follow span[data-heard] {
+  background: #c9f4df;
+  color: #07574c;
+  box-shadow: 0 0 0 2px #c9f4df;
+  border-radius: 6px;
+}
+@keyframes new-word {
+  from {
+    background-color: #ffe7a1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .live-words > span:last-child {
+    animation: new-word 0.36s ease-out;
+  }
+}
+.closet-voice:has(.mini) {
+  gap: 8px;
+}
+.mini {
+  gap: 6px;
+}
+.mini .talk,
+.mini .stop-listening {
+  min-height: 44px;
+  height: 44px;
+  font-size: 17px;
+  gap: 6px;
+  padding: 6px 10px;
+}
+.mini .stop-listening {
+  width: 44px;
+}
+.mini .meter {
+  gap: 2px;
+}
+.mini .meter i {
+  width: 3px;
+}
+.fitting-info:has(.mini) .wish-heard {
+  font-size: 19px;
+  font-weight: 950;
+  width: 100%;
+}
+.pace-panel {
+  display: grid;
+  gap: 14px;
+  border: 1px solid #e5d8f5;
+  background: #faf7ff;
+  border-radius: 20px;
+  padding: 16px;
+}
+.pace-panel .pace-row {
+  display: grid;
+  grid-template-columns: 145px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+.pace-panel h3,
+.pace-panel p {
+  margin: 0;
+}
+.pace-panel h3 {
+  font-size: 16px;
+}
+.pace-panel p {
+  font-weight: 550;
+  color: #5c4b71;
+  font-size: 14px;
+}
+.pace-picks {
+  display: flex;
+  gap: 6px;
+}
+.pace-picks button {
+  flex: 1;
+  min-height: 44px;
+  flex-direction: column;
+  font-weight: 700;
+  background: white;
+  color: #563b81;
+  border: 1px solid #e7dcf6;
+  border-radius: 13px;
+  padding: 8px 1px;
+  font-size: 15px;
+  gap: 2px;
+  white-space: nowrap;
+}
+.pace-picks button[aria-pressed="true"] {
+  background: #7142b2;
+  color: white;
+  border-color: #7142b2;
+}
+.pace-picks small {
+  font:
+    750 13px/1.1 Nunito,
+    sans-serif;
+}
+@media (max-width: 580px) {
+  .pace-panel {
+    padding: 12px;
+  }
+  .pace-panel .pace-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .pace-picks button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 900px) and (orientation: portrait) {
+  .activity > .answer-bar {
+    margin-top: 19px;
+    width: min(86%, 360px);
+  }
+  .practice-actions .answer-bar {
+    gap: 6px;
+  }
+  .practice-actions .answer-bar .talk {
+    font-size: 17px;
+    gap: 6px;
+    padding-inline: 4px;
+  }
+  .stop-listening {
+    width: 44px;
+    height: 44px;
+  }
+  .mini .talk {
+    font-size: 14px;
+    padding: 4px 9px;
+    gap: 4px;
+  }
+  .mini .meter {
+    display: none;
+  }
+  .mini .stop-listening {
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    padding: 4px;
+  }
+  .closet-voice:has(.mini) {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .fitting-info:has(.mini) .wish-heard {
+    font-size: 16px;
+  }
+  .cue.transcribing,
+  .practice-actions .cue.transcribing {
+    margin-top: 10px;
+    font-size: clamp(17px, 4vw, 22px);
+  }
+}
+@media (max-height: 685px) and (orientation: portrait), (max-height: 580px) and (orientation: landscape) {
+  .activity > .answer-bar {
+    margin-top: 12px;
+  }
+  .answer-bar .talk {
+    min-height: 43px;
+    font-size: 17px;
+    padding: 5px 9px;
+    gap: 6px;
+  }
+  .cue.transcribing,
+  .practice-actions .cue.transcribing {
+    margin-top: 7px;
+    font-size: 16px;
+    line-height: 1.15;
+  }
+  .practice-actions .stop-listening {
+    padding: 4px;
+  }
+  .mini .talk {
+    font-size: 13px;
+  }
+  .mini .meter {
+    display: none;
+  }
+  .mini .stop-listening {
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    padding: 4px;
+  }
+  .fitting-info:has(.mini) .wish-heard {
+    font-size: 15px;
+  }
+}
+@media (max-width: 365px) {
+  .practice-actions .meter i:first-child,
+  .practice-actions .meter i:last-child {
+    display: none;
+  }
+  .closet-voice:has(.mini) .coin {
+    display: none;
+  }
+}
+@media (orientation: landscape) and (max-height: 709px) and (min-height: 581px) {
+  .activity {
+    padding-block: 10px;
+  }
+  .activity:has(.answer-bar) .prompt {
+    min-height: 10svh;
+  }
+  .activity:has(.answer-bar) .choice .sample {
+    height: 20svh;
+  }
+  .activity:has(.answer-bar) .practice {
+    margin-top: 10px;
+  }
+  .activity:has(.answer-bar) .slower {
+    margin-block: 4px 8px;
+  }
+}
+@media (orientation: portrait) and (min-width: 600px) and (max-width: 900px) and (min-height: 960px) {
+  .app {
+    padding-inline: 18px;
+  }
+  .top {
+    height: clamp(78px, 7.3svh, 98px);
+  }
+  .top h1 {
+    font-size: 31px;
+    gap: 8px;
+  }
+  .tools {
+    gap: 10px;
+  }
+  .round,
+  .wallet,
+  .closet-button {
+    height: 48px;
+    min-width: 48px;
+    padding-inline: 12px;
+  }
+  .storybook {
+    min-height: calc(100svh - clamp(78px, 7.3svh, 98px) - 25px);
+    grid-template-rows: clamp(385px, calc(100svh - 595px), 52svh) auto;
+  }
+  .activity {
+    padding-block: 12px;
+  }
+  .chapter {
+    font-size: 18px;
+  }
+  .prompt {
+    min-height: clamp(70px, 7svh, 99px);
+  }
+  .prompt h2 {
+    font-size: 33px;
+  }
+  .choices {
+    max-width: 530px;
+    gap: 20px;
+  }
+  .choice {
+    max-width: 222px;
+    border-radius: 24px;
+    gap: 6px;
+  }
+  .choice .sample {
+    height: clamp(110px, calc(17svh - 46px), 182px);
+  }
+  .choice strong {
+    font-size: 23px;
+  }
+  .primary {
+    min-height: 58px;
+    font-size: 23px;
+  }
+  .activity > .primary,
+  .activity > .answer-bar {
+    width: min(70%, 410px);
+    min-width: 0;
+  }
+  .activity > .cue,
+  .practice-actions .cue {
+    font-size: 20px;
+  }
+  .activity .cue.transcribing {
+    font-size: 25px;
+  }
+  .model {
+    min-height: 174px;
+    max-width: 525px;
+  }
+  .slower {
+    font-size: 20px;
+    margin-block: 11px;
+  }
+  .practice-label {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+}
+
+/* Composite the two panels separately on tall, high-density tablet screens. */
+@media (orientation: portrait) and (min-height: 960px) {
+  .world,
+  .activity {
+    transform: translateZ(0);
+  }
+  .activity {
+    background: #fffcf6;
+  }
+}
+.fitting-info:has(.mini) .wish-heard {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  text-wrap: balance;
+}
+@media (max-width: 370px) {
+  .fitting-info:has(.mini) .wish-heard {
+    font-size: 14px;
+  }
+  .mini .talk {
+    min-height: 42px;
+  }
+}

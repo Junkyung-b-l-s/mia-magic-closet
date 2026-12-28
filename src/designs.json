@@ -1,0 +1,61 @@
+{
+  "slots": [
+    "dress",
+    "crown",
+    "wand",
+    "necklace",
+    "wings",
+    "place"
+  ],
+  "colors": {
+    "pink": "#ef79b7",
+    "blue": "#3c85e6",
+    "purple": "#a773e8",
+    "rainbow": "#c873da",
+    "gold": "#f6b837",
+    "silver": "#c4cddc",
+    "green": "#36bc8d",
+    "red": "#ee485f",
+    "yellow": "#ffdf4d",
+    "white": "#fffdf7",
+    "mint": "#86e2cb",
+    "orange": "#ff9051",
+    "black": "#3b3857",
+    "peach": "#ffb694",
+    "aqua": "#40dce7"
+  },
+  "motifs": [
+    "stars",
+    "hearts",
+    "flowers",
+    "butterflies",
+    "moons",
+    "diamonds",
+    "snowflakes",
+    "ribbons",
+    "unicorns",
+    "roses",
+    "pearls",
+    "clouds",
+    "shells",
+    "cherries",
+    "cats",
+    "bunnies",
+    "rainbows",
+    "dragons"
+  ],
+  "places": [
+    "castle",
+    "beach",
+    "garden",
+    "forest",
+    "palace",
+    "sky",
+    "ocean",
+    "ballroom",
+    "mountain",
+    "waterfall",
+    "space",
+    "meadow"
+  ]
+}

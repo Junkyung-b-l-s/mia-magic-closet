@@ -1,0 +1,38 @@
+{
+  "dialogue": {
+    "keys": 7752,
+    "sha256": "f6debb5e8f812494bd511f0c78a1cf5df1ad4ee2d73bea6501c1ba16df06beff"
+  },
+  "wardrobe": {
+    "files": 374,
+    "sha256": "e4578d79ac1f0f1530df18daac701a69e207324f731bb1b4f33897365a1ed106"
+  },
+  "adventure": {
+    "files": 7378,
+    "sha256": "6d3e72eebfe735da911f42e00131242b9f34aa4dbabab6044bc444eb151bb46b"
+  },
+  "phonics": {
+    "files": 46,
+    "sha256": "8f1e5eb407b1b25fb96d5d3ec00eb8b44a2b51f8e3098c3f49f35b2e1691cdbf"
+  },
+  "prize": {
+    "files": 1,
+    "sha256": "c94d5f1c0a46b26a7d301dcbb8e40828eb74685aa00ff91f685e0181337edd39"
+  },
+  "illustrations": {
+    "files": 375,
+    "sha256": "5f85d23a46d154a8c94d70d6878dd8629393fde5bc39d8a617922e9345b96995"
+  },
+  "screenshots": {
+    "files": 4,
+    "sha256": "1d084daf587db6c102abed5c452ee6cac95d93c8b827f77bb6252175f3f12cba"
+  },
+  "models": {
+    "files": 6,
+    "sha256": "84458bbc818913a5cf693f54dde52e6d84f591df01b397290af348ef2172c3cc"
+  },
+  "timings": {
+    "files": 2,
+    "sha256": "e69cbf4fccb6a4cc553e56261c4a7548a13a28cf7c7a796582d4791ef8acfff0"
+  }
+}

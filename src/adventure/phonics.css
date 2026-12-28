@@ -1,0 +1,261 @@
+.q-ladder .q-sound-it,
+button.q-sound-it {
+  color: #155b61;
+  background: #d9f5ef;
+  border: 1.5px solid #91d7ce;
+  border-radius: 40px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 900;
+  gap: 7px;
+  min-height: 40px;
+  padding: 4px 13px;
+}
+.q-blocks {
+  display: inline-flex;
+  gap: 2px;
+  align-items: center;
+}
+.q-blocks i {
+  width: 5px;
+  height: 10px;
+  border-radius: 5px;
+  background: #278e89;
+}
+.q-blocks i:nth-child(2) {
+  height: 19px;
+  background: #b04c84;
+}
+.q-blocks i:last-child {
+  height: 13px;
+  background: #e48821;
+}
+.q-sounds.sheet {
+  width: min(720px, 95vw);
+  max-height: 95svh;
+}
+.q-spell {
+  padding: 4px clamp(10px, 2.6vw, 30px) 25px;
+  text-align: center;
+}
+.q-spell-word,
+.q-spell-actions,
+.q-tiles,
+.q-spell-actions > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.q-spell .q-spell-word {
+  margin: auto;
+  color: #583360;
+  font-size: clamp(28px, 5.25vw, 50px);
+  padding: 5px clamp(8px, 1.7vw, 21px);
+  border-radius: 34px;
+  gap: 12px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  max-width: 100%;
+}
+.q-spell .q-spell-word[data-on] {
+  color: #9d275b;
+  background: #ffeed7;
+}
+.q-spell-word .q-token {
+  width: clamp(49px, 7vw, 86px);
+  aspect-ratio: 1;
+  flex-shrink: 0;
+}
+.q-spell-word small {
+  display: block;
+  font-size: clamp(14px, 1.8vw, 20px);
+  color: #84634e;
+  letter-spacing: 0;
+  margin-top: 4px;
+}
+.q-tiles {
+  gap: clamp(6px, 1vw, 11px);
+  padding: clamp(18px, 4svh, 40px) 0 15px;
+  flex-wrap: wrap;
+}
+.q-tiles .q-letter {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: center;
+  justify-content: center;
+  --ink: #7c3776;
+  --block: #ffe4f0;
+  --edge: #df9abc;
+  color: var(--ink);
+  background: var(--block);
+  min-width: clamp(45px, 7vw, 69px);
+  border: 2px solid var(--edge);
+  border-radius: clamp(14px, 2vw, 23px);
+  box-shadow:
+    0 5px var(--edge),
+    inset 0 3px #ffffff96;
+  min-height: clamp(63px, 8.7vw, 93px);
+  padding: 3px clamp(7px, 1vw, 15px);
+  font-size: clamp(25px, 4vw, 41px);
+  line-height: 1.1;
+  transition:
+    transform 0.11s,
+    background 0.11s;
+  font-weight: 950;
+}
+.q-tiles .q-letter:nth-child(3n + 2) {
+  --ink: #126567;
+  --block: #d8f7f3;
+  --edge: #66c2bd;
+}
+.q-tiles .q-letter:nth-child(3n) {
+  --ink: #5c3992;
+  --block: #eee4ff;
+  --edge: #b29cdd;
+}
+.q-letter i {
+  display: block;
+  margin: 6px auto 3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.52;
+}
+.q-tiles .q-letter[aria-pressed="true"] {
+  --ink: #703416;
+  --block: #ffdc70;
+  --edge: #e58a2c;
+  transform: translateY(-9px) rotate(-2deg);
+}
+.q-spell p {
+  margin: 9px 0 20px;
+  font-size: clamp(14px, 1.6vw, 18px);
+  color: #715766;
+  font-weight: 700;
+}
+.q-spell-actions {
+  gap: 12px;
+}
+.q-spell-actions button {
+  gap: 7px;
+  background: #eee4ff;
+  color: #633488;
+  border-radius: 28px;
+  min-height: 50px;
+  padding: 6px clamp(14px, 3.8vw, 40px);
+  font-size: clamp(17px, 2.1vw, 22px);
+  font-weight: 900;
+}
+.q-spell-actions button:last-child {
+  background: #ac2672;
+  color: #fff;
+}
+.q-break .q-menu button[aria-label="Auto next"] {
+  grid-column: 1/-1;
+}
+.q-break .q-menu button[aria-label="Auto next"][aria-pressed="true"] {
+  background: #d7f6ef;
+  color: #245f59;
+}
+@media (max-width: 970px) {
+  .quest .q-ladder {
+    gap: 8px;
+  }
+  .quest .q-ladder button {
+    padding-inline: 10px;
+    gap: 3px;
+  }
+}
+@media (max-width: 860px) and (orientation: landscape), (max-width: 450px) {
+  .quest .q-ladder {
+    gap: 6px;
+  }
+  .quest .q-ladder button {
+    padding-inline: 8px;
+    gap: 2px;
+    font-size: 14px;
+  }
+  .quest .q-ladder .q-rungs {
+    gap: 2px;
+  }
+  .quest .q-ladder .q-rungs b {
+    width: 4px;
+  }
+  .quest .q-ladder .q-blocks {
+    display: none;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .q-tiles {
+    padding: 12px 0;
+  }
+  .q-tiles .q-letter {
+    min-width: 48px;
+    min-height: 55px;
+    font-size: 26px;
+  }
+  .q-spell {
+    padding-bottom: 10px;
+  }
+  .q-spell .q-spell-word {
+    font-size: 27px;
+  }
+  .q-spell .q-spell-word .q-token {
+    width: 48px;
+  }
+  .q-spell p {
+    margin: 0 0 8px;
+  }
+  .q-spell-actions button {
+    min-height: 42px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .q-tiles .q-letter[aria-pressed="true"] {
+    transform: none;
+  }
+  .q-tiles .q-letter {
+    transition: none;
+  }
+}
+
+.g-picture button.q-sound-it {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  z-index: 2;
+}
+
+.quest .q-practice .radio-deck .radio-bottom .stay {
+  grid-area: 1/2;
+  min-height: 42px;
+}
+.q-practice .q-compare {
+  max-width: 32%;
+  gap: 3px;
+}
+.q-practice .q-compare button {
+  padding-inline: 8px;
+  min-width: 0;
+}
+.q-practice .q-compare button.q-pair {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: block;
+}
+.q-practice .q-compare button.q-pair svg {
+  vertical-align: middle;
+  margin-right: 3px;
+}
+.q-practice .q-compare button[aria-label="Clear recording"] {
+  min-width: 32px;
+}
+@media (max-width: 950px) {
+  .q-practice .q-compare button.q-pair svg {
+    display: none;
+  }
+}

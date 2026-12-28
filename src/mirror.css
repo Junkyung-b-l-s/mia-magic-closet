@@ -1,0 +1,341 @@
+.my-face {
+  position: absolute;
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+}
+.photo-booth {
+  width: min(780px, 95vw);
+}
+.booth {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(266px, 1fr);
+  align-items: center;
+  gap: 26px;
+  padding: 8px 14px 20px;
+}
+.glass {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  max-width: min(50svh, 340px);
+  border: 6px solid #ffdf93;
+  outline: 2px solid #cd8744;
+  box-shadow:
+    0 7px 0 #cd8744,
+    0 16px 26px #3c145927;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #f7e0fc;
+  user-select: none;
+  margin: auto;
+}
+.glass[data-edit="true"] {
+  touch-action: none;
+  cursor: move;
+}
+.glass video,
+.close-up,
+.aim,
+.looking {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.glass video {
+  transform: scaleX(-1);
+  object-fit: cover;
+}
+.close-up {
+  background: radial-gradient(ellipse at 55% 22%, #fff6d5, #ffe7fb 36%, #c1a0eb);
+}
+.close-up > div {
+  position: absolute;
+  left: -116.4516%;
+  top: -16.774%;
+  width: 330.3226%;
+  aspect-ratio: 2/3;
+}
+.mirror-base {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.aim {
+  pointer-events: none;
+}
+.aim i {
+  position: absolute;
+  left: 26%;
+  top: 18%;
+  width: 48%;
+  height: 62%;
+  border: 3px dashed #ffffe4;
+  box-shadow: 0 0 0 120px #1b102e47;
+  border-radius: 48% 48% 47% 47%;
+}
+.aim b {
+  position: absolute;
+  top: 45%;
+  left: 28%;
+  width: 44%;
+  height: 2px;
+  border-top: 2px dashed #fff8b5;
+}
+.looking {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  background: #5f3599bb;
+  color: white;
+  font-weight: 900;
+  font-size: 22px;
+}
+.photo-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: stretch;
+  justify-content: center;
+  text-align: center;
+}
+.photo-actions h3 {
+  font-size: 30px;
+}
+.photo-actions p {
+  font-size: 15px;
+  line-height: 1.6;
+  word-break: keep-all;
+  color: #6d577e;
+  font-weight: 600;
+}
+.photo-actions label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 850;
+}
+.photo-actions input[type="range"] {
+  width: 75%;
+  accent-color: #7043b4;
+  height: 26px;
+  touch-action: none;
+}
+.photo-actions label.remember-me {
+  justify-content: center;
+  font-size: 14px;
+  letter-spacing: -0.04em;
+}
+.remember-me input {
+  margin: 0;
+  width: 22px;
+  height: 22px;
+  accent-color: #7246ae;
+}
+.photo-actions .primary {
+  min-height: 52px;
+  width: 100%;
+  margin: 0;
+  font-size: 21px;
+}
+.photo-skip,
+.photo-link button {
+  font-size: 16px;
+  color: #684297;
+  font-weight: 900;
+  min-height: 44px;
+}
+.photo-link {
+  display: flex;
+  justify-content: space-around;
+}
+.mirror-hello {
+  display: flex;
+  position: absolute;
+  bottom: 4.2%;
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+  padding: 5px;
+  gap: 2px;
+  background: #fffcf6;
+  border: 1px solid white;
+  border-radius: 38px;
+  box-shadow:
+    0 3px 1px #41275e47,
+    0 6px 24px #331f5038;
+  z-index: 7;
+  width: max-content;
+  max-width: 96%;
+}
+.mirror-hello button {
+  min-height: 44px;
+  padding: 0 16px;
+  color: white;
+  font-size: 18px;
+  font-weight: 950;
+  border-radius: 27px;
+  gap: 8px;
+  background: linear-gradient(#f96290, #c6326c);
+}
+.mirror-hello button + button {
+  background: transparent;
+  color: #6f5582;
+  padding: 0;
+  width: 39px;
+}
+.mirror-hello svg {
+  flex-shrink: 0;
+}
+.world .studio-tools {
+  position: absolute;
+  z-index: 6;
+  top: 73px;
+  left: 17px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.world .studio-tools .round {
+  height: 46px;
+  min-width: 46px;
+  position: relative;
+  color: var(--grape);
+  padding: 0 10px;
+  gap: 5px;
+  font-weight: 970;
+  font-size: 15px;
+}
+.world .studio-tools .round:has(img) {
+  padding: 0;
+}
+.studio-tools img {
+  width: 32px;
+  height: 39px;
+  object-fit: contain;
+}
+@media (max-width: 760px) {
+  .world .studio-tools {
+    top: 62px;
+    left: 12px;
+  }
+  .world .studio-tools .round {
+    min-width: 41px;
+    height: 41px;
+    padding: 0 8px;
+  }
+  .mirror-hello button {
+    font-size: 16px;
+    padding: 0 12px;
+  }
+  .mirror-hello {
+    padding: 3px;
+    bottom: 8px;
+  }
+  .mirror-hello button + button {
+    width: 36px;
+  }
+}
+@media (max-width: 644px) {
+  .booth {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 0 6px;
+  }
+  .glass {
+    max-width: min(58vw, 33svh);
+  }
+  .photo-actions {
+    gap: 9px;
+    max-width: 360px;
+    width: 100%;
+  }
+  .photo-actions h3 {
+    font-size: 24px;
+  }
+  .photo-actions p {
+    font-size: 14px;
+  }
+  .photo-actions label {
+    font-size: 14px;
+  }
+  .photo-booth .sheet-inner {
+    gap: 12px;
+  }
+  .photo-actions label.remember-me {
+    font-size: 13px;
+  }
+}
+@media (max-height: 680px) {
+  .world .studio-tools {
+    left: 11px;
+    top: 60px;
+  }
+  .world .studio-tools .round {
+    height: 40px;
+    min-width: 40px;
+    padding: 0 7px;
+  }
+  .mirror-hello {
+    bottom: 5px;
+    padding: 3px;
+  }
+  .mirror-hello button {
+    font-size: 14px;
+    min-height: 38px;
+    padding: 0 10px;
+  }
+  .photo-actions {
+    gap: 5px;
+  }
+  .booth {
+    padding: 0 4px;
+  }
+  .photo-booth .sheet-inner {
+    gap: 10px;
+  }
+  .photo-link button {
+    min-height: 38px;
+  }
+  .glass {
+    max-width: min(31svh, 60vw);
+  }
+}
+@media (max-height: 490px) and (orientation: landscape) {
+  .booth {
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    gap: 18px;
+  }
+  .glass {
+    max-width: 48svh;
+  }
+  .photo-actions h3 {
+    font-size: 22px;
+  }
+  .photo-actions p {
+    font-size: 14px;
+  }
+  .photo-booth .sheet-inner {
+    padding: 10px;
+  }
+  .photo-actions .primary {
+    min-height: 42px;
+    font-size: 18px;
+  }
+  .photo-actions label.remember-me {
+    font-size: 13px;
+  }
+  .photo-actions input[type="range"] {
+    height: 20px;
+  }
+  .photo-actions .photo-link button {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,279 @@
+/* The 12 portraits share a neck at (518,303) on a 1024 x 1536 canvas.
+   The tiara is a child of that joint. The neckline, hands and hem stay put. */
+.portrait,
+.animal img,
+.pet-head {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.portrait {
+  transform-origin: 50.6% 19.7%;
+}
+.animal,
+.pet-friend {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+.pet-friend {
+  pointer-events: auto;
+  border-radius: 50%;
+}
+.pet-friend:hover:not(:disabled),
+.pet-friend:active:not(:disabled) {
+  transform: none;
+}
+.animal img {
+  object-fit: contain;
+}
+.paws {
+  z-index: 1;
+}
+.pet-head {
+  z-index: 2;
+  transform-origin: var(--joint);
+}
+.pet-bunny {
+  --joint: 51% 53%;
+  --cut: 51%;
+  --soft: 54%;
+}
+.pet-kitten {
+  --joint: 50% 46%;
+  --cut: 44%;
+  --soft: 47%;
+}
+.pet-puppy {
+  --joint: 48% 38%;
+  --cut: 36%;
+  --soft: 39%;
+}
+.pet-unicorn {
+  --joint: 37% 36%;
+  --cut: 35%;
+  --soft: 38%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gown {
+    clip-path: inset(18.25% 0 0);
+  }
+  .face {
+    mask-image: linear-gradient(#000 19.05%, transparent 20.6%);
+  }
+  .portrait {
+    animation: watch 8.3s ease-in-out infinite;
+    transition: rotate 0.46s ease;
+  }
+  [data-pose="listening"] .portrait {
+    rotate: -2.4deg;
+  }
+  [data-pose="happy"] .portrait {
+    animation: nod 0.86s ease-in-out 1;
+  }
+  @keyframes watch {
+    0%,
+    65%,
+    100% {
+      transform: none;
+    }
+    32% {
+      transform: perspective(950px) translateY(-0.13%) rotateY(2.4deg) rotateZ(0.75deg);
+    }
+    86% {
+      transform: perspective(950px) rotateY(-1.6deg) rotateZ(-0.4deg);
+    }
+  }
+  @keyframes nod {
+    0%,
+    100% {
+      transform: none;
+    }
+    34% {
+      transform: perspective(850px) translateY(0.44%) rotateX(-7deg) rotateZ(1.1deg);
+    }
+    76% {
+      transform: perspective(850px) translateY(-0.12%) rotateX(2deg);
+    }
+  }
+  .paws {
+    clip-path: inset(var(--cut) 0 0);
+  }
+  .pet-head {
+    mask-image: linear-gradient(#000 var(--soft), transparent calc(var(--soft) + 2.2%));
+    animation: curious 6.7s ease-in-out infinite;
+    transition: rotate 0.44s ease-out;
+  }
+  .pet-unicorn .paws {
+    clip-path: polygon(0 35%, 58% 35%, 58% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .pet-unicorn .pet-head {
+    clip-path: inset(0 42% 0 0);
+  }
+  .pet-kitten .pet-head {
+    animation-delay: -2s;
+  }
+  .pet-puppy .paws {
+    clip-path: polygon(0 36%, 100% 36%, 100% 62%, 76% 62%, 72% 81%, 76% 93%, 100% 93%, 100% 100%, 0 100%);
+  }
+  .tail {
+    clip-path: polygon(78% 63%, 100% 63%, 100% 91%, 74% 91%, 70% 81%, 76% 76%);
+    transform-origin: 72% 84%;
+    animation: wag 3.8s ease-in-out infinite;
+  }
+  .pet-bunny .muzzle {
+    clip-path: polygon(0 0, 50% 0, 50% 22%, 56% 24%, 62% 28%, 66% 34%, 100% 34%, 100% 100%, 0 100%);
+  }
+  .ear {
+    clip-path: polygon(50% 0, 100% 0, 100% 37%, 60% 33%, 50% 26%);
+    transform-origin: 58% 27%;
+    animation: twitch 5.2s ease-in-out infinite;
+  }
+  [data-pose="listening"] .pet-head {
+    rotate: 3.2deg;
+  }
+  [data-pose="happy"] .pet-head,
+  [data-greeted] .pet-head {
+    animation:
+      delight 0.82s ease-out,
+      curious 6.7s 0.82s ease-in-out infinite;
+  }
+  [data-pose="happy"] .ear,
+  [data-greeted] .ear {
+    animation:
+      wiggle 0.6s ease-in-out 2,
+      twitch 5.2s 1.2s ease-in-out infinite;
+  }
+  [data-pose="happy"] .tail,
+  [data-greeted] .tail {
+    animation:
+      wag 0.98s ease-in-out 2,
+      wag 3.8s 1.96s ease-in-out infinite;
+  }
+  @keyframes curious {
+    0%,
+    40%,
+    100% {
+      transform: none;
+    }
+    14%,
+    25% {
+      transform: perspective(370px) rotateY(5deg) rotateZ(2.8deg);
+    }
+    75% {
+      transform: perspective(370px) rotateY(-3deg) rotateZ(-1.1deg);
+    }
+  }
+  @keyframes delight {
+    0%,
+    100% {
+      transform: none;
+    }
+    32% {
+      transform: perspective(350px) rotateX(-8deg) rotateZ(-3.1deg) translateY(1.2%);
+    }
+    68% {
+      transform: perspective(350px) rotateX(2deg) rotateZ(1.3deg) translateY(-0.6%);
+    }
+  }
+  @keyframes wag {
+    0%,
+    35%,
+    60%,
+    100% {
+      transform: rotate(0);
+    }
+    12%,
+    48% {
+      transform: rotate(9deg);
+    }
+    24% {
+      transform: rotate(-8deg);
+    }
+  }
+  @keyframes twitch {
+    0%,
+    55%,
+    68%,
+    100% {
+      transform: none;
+    }
+    60% {
+      transform: rotate(8deg);
+    }
+    64% {
+      transform: rotate(-3deg);
+    }
+  }
+  @keyframes wiggle {
+    30% {
+      transform: rotate(8deg);
+    }
+    60% {
+      transform: rotate(-5deg);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait .face,
+  .pet-head,
+  .tail,
+  .confetti,
+  .magic span:nth-child(n + 8) {
+    display: none;
+  }
+  .magic span {
+    opacity: 0.65;
+  }
+}
+
+/* Leave the lower right free for the camera invitation and voice controls.
+   A friend occupies 30.27% of the figure. Keep its outer edge 4% inside the scene. */
+.world .visitor {
+  --pet-x: max(calc(15.625% - 72px), calc(65.14% - 46cqw));
+}
+.world:has(.visitor) .mirror-hello {
+  left: auto;
+  right: 3.2%;
+  transform: none;
+}
+@container stage (max-width: 484px) {
+  .world:has(.visitor) .voice-review .voice-bars {
+    display: none;
+  }
+  .world:has(.visitor) .voice-review button {
+    font-size: 14px;
+    padding: 0 7px;
+  }
+  .world:has(.visitor) .mirror-hello button {
+    font-size: 15px;
+    padding: 0 9px;
+  }
+}
+@container stage (max-width: 348px) {
+  .world:has(.visitor) .mirror-hello button {
+    font-size: 14px;
+    padding: 0 6px;
+    gap: 3px;
+  }
+  .world:has(.visitor) .voice-review button {
+    font-size: 13px;
+    padding: 0 5px;
+  }
+  .world:has(.visitor) .voice-review .erase-take {
+    width: 29px;
+  }
+}
+
+main:has(dialog[open]) > .storybook *,
+main:has(dialog[open]) > .storybook *::before,
+main:has(dialog[open]) > .storybook *::after {
+  animation-play-state: paused !important;
+}
+dialog[aria-busy="true"] .sheet-inner {
+  pointer-events: none;
+}

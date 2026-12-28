@@ -1,0 +1,7 @@
+* text=auto
+*.webp binary
+*.mp3 binary
+*.bin binary
+*.gz binary
+*.png binary
+*.sh text eol=lf

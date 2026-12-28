@@ -1,0 +1,15 @@
+Offline English practice
+Pronunciada 1.6.0, Apache 2.0, https://github.com/moglearn/pronunciada
+The application uses only the English targets and bundle. See LICENSE.txt and NOTICE.txt.
+CMUdict copyright Carnegie Mellon University (CMUdict.txt). ONNX Runtime (ORT.txt).
+
+Zhu et al., ZIPA: A family of efficient models for multilingual phone recognition
+https://huggingface.co/anyspeech/zipa-small-crctc-500k
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pronunciada supplies a quantized, optimized derivative described in NOTICE.txt.
+Redistributed here with lossless gzip compression and new file names.
+Pronunciada model snapshot ad934921a1501018cf9e34406d37b2f6dbe58b2c
+https://huggingface.co/spaces/kimitonatsu/pronunciada/tree/ad934921a1501018cf9e34406d37b2f6dbe58b2c/models
+zipa.bin = model.onnx (before compression SHA256 11f0aec6411346c00a358b630fcedd60f7f90f72909f2634a4f3ea0f63e4bdd0)
+english.bin = pronunciada-en.bin (before compression SHA256 83c9b6886faa9a25348d77509b36f11afba7bc916edf2f4864095502096be979)
+lexicon.json is an English game vocabulary generated with scripts/sound-targets.py.

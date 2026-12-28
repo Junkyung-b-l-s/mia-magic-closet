@@ -1,0 +1,233 @@
+.sheet.book {
+  width: min(970px, 96vw);
+}
+.book .illustration {
+  min-width: 0;
+}
+@media (max-height: 625px) and (orientation: portrait) {
+  .sheet.book .sheet-inner {
+    gap: 7px;
+    padding: 9px;
+  }
+  .book .illustration {
+    height: 23svh;
+  }
+  .book .spread {
+    gap: 7px;
+  }
+  .book .story-lines > button {
+    font-size: 14px;
+    min-height: 43px;
+    padding: 3px 7px;
+    gap: 5px;
+  }
+  .book .story-lines h3 {
+    font-size: 20px;
+  }
+  .book .book-controls {
+    gap: 4px;
+  }
+}
+.spread {
+  display: grid;
+  grid-template-columns: minmax(0, 44%) 1fr;
+  gap: 22px;
+  align-items: stretch;
+}
+.illustration {
+  min-height: 0;
+  height: min(68svh, 560px);
+  overflow: hidden;
+  border: 5px solid white;
+  box-shadow: 0 3px 20px #6a3f6126;
+  border-radius: 22px;
+}
+.story-lines {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 9px;
+  text-align: center;
+}
+.story-lines h3 {
+  font-size: clamp(23px, 3vw, 36px);
+  margin: 0 0 10px;
+  color: #954065;
+}
+.story-lines > button {
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 900;
+  text-align: left;
+  line-height: 1.25;
+  letter-spacing: -0.023em;
+  padding: 6px 13px 6px 6px;
+  gap: 9px;
+  border-radius: 18px;
+  min-height: 50px;
+  background: #fff;
+  border: 2px solid color-mix(in srgb, var(--tint) 35%, #eee6f7);
+}
+.story-lines > button[aria-pressed="true"] {
+  border-color: #b290e1;
+  background: #f7f0ff;
+}
+.story-lines > button > span:not(.effect-icon) {
+  flex: 1;
+}
+.story-lines .follow {
+  font: inherit;
+  letter-spacing: inherit;
+}
+.story-lines .icon {
+  color: var(--grape);
+}
+.story-lines .thumb,
+.story-lines .effect-icon {
+  height: clamp(43px, 8svh, 66px);
+  width: 16%;
+  min-width: 38px;
+  object-fit: contain;
+}
+.story-lines .effect-icon .icon {
+  width: 80%;
+  height: 80%;
+  color: currentColor;
+}
+.book-controls {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  align-items: center;
+  margin-top: 14px;
+}
+.book-controls .primary {
+  min-width: 153px;
+}
+.book-controls .primary .icon {
+  color: white;
+  fill: white;
+}
+.page-number {
+  color: #736280;
+  font-size: 14px;
+}
+.book-link {
+  align-self: center;
+  border-radius: 30px;
+  background: #f5ecff;
+  padding: 9px 22px;
+  min-height: 44px;
+  gap: 10px;
+  color: #6b429e;
+  font-size: 18px;
+  font-weight: 900;
+}
+.cover .badge {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  display: grid;
+  place-items: center;
+  background: #fff8e4;
+  border-radius: 50%;
+  padding: 5px;
+  box-shadow: 0 2px 6px #48315333;
+}
+.ending-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+@media (max-width: 740px) and (orientation: portrait) {
+  .spread {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .illustration {
+    height: clamp(118px, 30svh, 300px);
+    border-radius: 15px;
+    border-width: 3px;
+  }
+  .story-lines {
+    gap: 6px;
+  }
+  .story-lines h3 {
+    margin: 2px 0 4px;
+    font-size: 23px;
+  }
+  .story-lines > button {
+    font-size: clamp(15px, 4.3vw, 20px);
+    min-height: 46px;
+    padding: 4px 10px 4px 6px;
+    gap: 7px;
+  }
+  .story-lines .thumb,
+  .story-lines .effect-icon {
+    height: clamp(35px, 5svh, 55px);
+  }
+  .book-controls {
+    margin-top: 4px;
+    gap: 7px;
+  }
+  .book-controls .primary {
+    min-width: 0;
+    font-size: 16px;
+  }
+  .ending-links {
+    gap: 12px;
+  }
+  .ending-links .book-link,
+  .ending-links .again {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+  .ending-links .book-link {
+    padding: 5px 12px;
+  }
+}
+@media (max-height: 580px) and (orientation: landscape) {
+  .book .sheet-inner {
+    gap: 4px;
+  }
+  .spread {
+    gap: 12px;
+    grid-template-columns: 36% 1fr;
+  }
+  .illustration {
+    height: 73svh;
+  }
+  .story-lines h3 {
+    font-size: 20px;
+    margin: 0 0 1px;
+  }
+  .story-lines {
+    gap: 4px;
+    position: relative;
+  }
+  .story-lines > button {
+    font-size: 16px;
+    min-height: 40px;
+    padding: 0 8px;
+  }
+  .story-lines .thumb,
+  .story-lines .effect-icon {
+    height: 36px;
+    width: 14%;
+  }
+  .book-controls {
+    margin-top: 3px;
+  }
+  .page-number {
+    position: absolute;
+    right: 5px;
+    top: 1px;
+  }
+  .ending-links .book-link,
+  .ending-links .again {
+    font-size: 16px;
+    min-height: 40px;
+  }
+}

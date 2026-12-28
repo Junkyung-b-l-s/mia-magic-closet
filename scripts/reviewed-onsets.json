@@ -1,0 +1,48 @@
+{
+  "trail-balloon-balloon-balloon-2": {
+    "sha256": "a301e40293702092700c2065248c53b69a5ea9e786249b6765dbd412e35a628b",
+    "starts": [
+      50,
+      560,
+      810
+    ]
+  },
+  "trail-hedges-hedges-arrow-0": {
+    "sha256": "0bd0ece1e5eaa457c19b3a87c7b447200cdc36d90e061988158470d84727bd86",
+    "starts": [
+      150
+    ]
+  },
+  "trail-market-market-apple-3-v4": {
+    "sha256": "55b2c5c916e33d98b6887fbd23479974d6d5fa031a696dadb794357d2a65370e",
+    "starts": [
+      80,
+      530,
+      1070,
+      1370,
+      1690
+    ]
+  },
+  "trail-station-station-bus-4-v2": {
+    "sha256": "d69ecc34aff46564704ff012d4af1e7e645504a906259ee2404a155634deb8d0",
+    "starts": [
+      50,
+      490,
+      981,
+      1010,
+      1640,
+      1880,
+      2060,
+      2720,
+      2970
+    ]
+  },
+  "trail-trail-ride-1-v2": {
+    "sha256": "d67f9db4a14521e1a4cc6d4dc52532d5ea15196893be6347885dbee1dfb2d38b",
+    "starts": [
+      80,
+      560,
+      1190
+    ]
+  }
+}

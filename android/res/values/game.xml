@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Mia Showcase</string>
+    <color name="violet">#6642a7</color>
+    <color name="paper">#f5e9f9</color>
+    <style name="Game" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:colorAccent">@color/violet</item>
+    </style>
+</resources>

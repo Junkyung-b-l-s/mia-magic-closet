@@ -1,0 +1,120 @@
+.choice.confirm {
+  outline: 4px solid #1b998a;
+  outline-offset: 2px;
+}
+.choice.confirm strong {
+  color: #126d61;
+}
+.learn-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 1vw, 14px);
+}
+.learn-tools button {
+  gap: 3px;
+  font-weight: 850;
+  padding-inline: 7px;
+}
+.change-step {
+  color: #64408a;
+  background: #f2e8ff;
+  border-radius: 24px;
+  font-size: 16px;
+  min-height: 40px;
+}
+
+.recents li .sound-tip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: #605175;
+  font:
+    550 13px/1.45 system-ui,
+    sans-serif;
+  word-break: keep-all;
+}
+.recents li .sound-tip button {
+  flex-direction: row;
+  min-height: 36px;
+  width: auto;
+  height: auto;
+  border-radius: 22px;
+  background: #eeebff;
+  padding: 5px 10px;
+  color: #6437a4;
+  font-weight: 850;
+  font-size: 15px;
+}
+.recents li .sound-tip[data-sound="close"] {
+  color: #177361;
+}
+.voice-review .compare-voice {
+  color: #674008;
+  background: #ffe9ac;
+  text-transform: capitalize;
+}
+.voice-review .compare-voice[aria-pressed="true"] {
+  color: #fff;
+  background: #9d6000;
+}
+@container stage (max-width: 600px) {
+  .world .voice-review:has(.compare-voice) .voice-bars {
+    display: none;
+  }
+  .world .voice-review:has(.compare-voice) button {
+    font-size: 14px;
+    padding-inline: 7px;
+  }
+}
+@container stage (max-width: 460px) {
+  .world .voice-review:has(.compare-voice) {
+    gap: 2px;
+    padding: 3px;
+    right: 6px;
+  }
+  .world .voice-review:has(.compare-voice) button {
+    font-size: 13px;
+    padding-inline: 6px;
+    gap: 3px;
+    min-height: 39px;
+  }
+  .world .voice-review:has(.compare-voice) .erase-take {
+    width: 29px;
+  }
+}
+@media (max-width: 620px), (max-height: 580px) {
+  .learn-tools {
+    gap: 5px;
+  }
+  .learn-tools button {
+    font-size: 14px;
+    min-height: 36px;
+    padding-inline: 6px;
+  }
+  .cheer {
+    margin-top: 10px;
+    gap: 10px;
+  }
+  .cheer > .icon {
+    height: 42px;
+  }
+
+  .cheer strong {
+    font-size: 18px;
+  }
+}
+@media (orientation: landscape) and (max-height: 405px) {
+  .cheer > .icon {
+    display: none;
+  }
+}
+@media (max-width: 390px) {
+  .learn-tools button {
+    padding-inline: 5px;
+  }
+  .learn-tools .change-step svg {
+    display: none;
+  }
+}

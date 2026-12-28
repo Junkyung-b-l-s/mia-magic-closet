@@ -1,0 +1,470 @@
+[
+  {
+    "id": "river",
+    "title": "Puppy River",
+    "ko": "강아지를 구해요",
+    "place": "river",
+    "guide": "puppy",
+    "start": "The water is rising! Can you help Puppy?",
+    "end": "Puppy is safe! Look at those little tracks.",
+    "timed": true,
+    "cards": [
+      {
+        "action": "bridge",
+        "meaning": "다리",
+        "lines": [
+          "Bridge!",
+          "A bridge, please.",
+          "I need a bridge.",
+          "I need a strong bridge.",
+          "I need a strong bridge to help Puppy."
+        ]
+      },
+      {
+        "action": "wood",
+        "meaning": "나무 재료",
+        "lines": [
+          "Wood!",
+          "Bring wood!",
+          "I need some wood.",
+          "I need some more wood.",
+          "I need more wood so we can cross."
+        ]
+      },
+      {
+        "action": "rope",
+        "meaning": "밧줄",
+        "lines": [
+          "Rope!",
+          "More rope, please.",
+          "I need a rope.",
+          "I need a long rope.",
+          "I need a long rope to tie it up."
+        ]
+      },
+      {
+        "action": "puppy",
+        "meaning": "강아지",
+        "lines": [
+          "Puppy!",
+          "Come, Puppy!",
+          "Come here, Puppy!",
+          "Come to me, little Puppy!",
+          "Come to me, Puppy, and I will help you."
+        ]
+      },
+      {
+        "action": "boat",
+        "meaning": "배",
+        "lines": [
+          "Boat!",
+          "A boat, please.",
+          "I need a boat.",
+          "I need a little boat.",
+          "I need a little boat to reach Puppy."
+        ]
+      },
+      {
+        "action": "sail",
+        "meaning": "돛",
+        "lines": [
+          "Sail!",
+          "A sail, please.",
+          "We need a sail.",
+          "We need a big sail.",
+          "We need a big sail to catch the wind."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trail",
+    "title": "The Secret Trail",
+    "ko": "강아지와 단서를 찾아요",
+    "place": "trail",
+    "guide": "puppy",
+    "start": "Let's take a walk! Where do the tracks go?",
+    "end": "A magic feather! It came from the sky.",
+    "timed": false,
+    "cards": [
+      {
+        "action": "cross",
+        "meaning": "다리를 건너다",
+        "lines": [
+          "Bridge!",
+          "Cross the bridge!",
+          "Let's cross the bridge.",
+          "Let's cross the little bridge.",
+          "Let's cross the bridge and follow the tracks."
+        ]
+      },
+      {
+        "action": "flower",
+        "meaning": "꽃",
+        "lines": [
+          "Flower!",
+          "A flower!",
+          "I see a flower.",
+          "I see a pink flower.",
+          "I see a pink flower by the path."
+        ]
+      },
+      {
+        "action": "tracks",
+        "meaning": "발자국",
+        "lines": [
+          "Tracks!",
+          "Little tracks!",
+          "Let's follow the tracks.",
+          "Let's follow these little tracks.",
+          "Let's follow these tracks to find a friend."
+        ]
+      },
+      {
+        "action": "feather",
+        "meaning": "깃털",
+        "lines": [
+          "Feather!",
+          "A feather!",
+          "I found a feather.",
+          "I found a magic feather.",
+          "I found a magic feather on the path."
+        ]
+      },
+      {
+        "action": "ride",
+        "meaning": "배를 타다",
+        "lines": [
+          "Boat!",
+          "Our boat!",
+          "Let's ride in the boat.",
+          "Let's ride in the little boat.",
+          "Let's ride in the boat and look for tracks."
+        ]
+      },
+      {
+        "action": "tree",
+        "meaning": "나무",
+        "lines": [
+          "Tree!",
+          "A tree!",
+          "I see a tree.",
+          "I see a tall tree.",
+          "I see a tall tree by the path."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sky",
+    "title": "The Windy Sky",
+    "ko": "바람을 멈추고 유니콘을 구해요",
+    "place": "sky",
+    "guide": "unicorn",
+    "start": "Unicorn is stuck! Can you stop the wind?",
+    "end": "You did it! Let's have a picnic together.",
+    "timed": true,
+    "cards": [
+      {
+        "action": "lift",
+        "meaning": "깃털을 들다",
+        "lines": [
+          "Feather!",
+          "Lift the feather!",
+          "I have the feather.",
+          "I can lift the feather.",
+          "I can lift the feather to make it glow."
+        ]
+      },
+      {
+        "action": "wind",
+        "meaning": "바람",
+        "lines": [
+          "Wind!",
+          "Wind, stop!",
+          "Please stop the wind.",
+          "Please stop the strong wind.",
+          "Please stop the wind so we can fly."
+        ]
+      },
+      {
+        "action": "cloud",
+        "meaning": "구름",
+        "lines": [
+          "Cloud!",
+          "A cloud, please.",
+          "I need a cloud.",
+          "I need a soft cloud.",
+          "I need a soft cloud to land on."
+        ]
+      },
+      {
+        "action": "fly",
+        "meaning": "날다",
+        "lines": [
+          "Fly!",
+          "Let's fly!",
+          "We can fly now.",
+          "We can fly home together.",
+          "We can fly home because the wind stopped."
+        ]
+      },
+      {
+        "action": "star",
+        "meaning": "별",
+        "lines": [
+          "Star!",
+          "Shine, Star!",
+          "The star is bright.",
+          "The little star is bright.",
+          "The star is bright enough to show the way."
+        ]
+      },
+      {
+        "action": "rainbow",
+        "meaning": "무지개",
+        "lines": [
+          "Rainbow!",
+          "A rainbow!",
+          "I see a rainbow.",
+          "I see a bright rainbow.",
+          "I see a rainbow between the clouds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "picnic",
+    "title": "A Picnic for Friends",
+    "ko": "친구들에게 간식을 나눠 줘요",
+    "place": "picnic",
+    "guide": "bunny",
+    "start": "Our friends are hungry. What can we share?",
+    "end": "Did you hear that? Kitten is lost in the woods!",
+    "timed": false,
+    "cards": [
+      {
+        "action": "basket",
+        "meaning": "바구니",
+        "lines": [
+          "Basket!",
+          "Open the basket!",
+          "Let's open the basket.",
+          "Let's open the picnic basket.",
+          "Let's open the basket and share our lunch."
+        ]
+      },
+      {
+        "action": "apple",
+        "meaning": "사과",
+        "lines": [
+          "Apple!",
+          "An apple!",
+          "Have an apple.",
+          "Have a red apple, Unicorn.",
+          "You can have an apple if you are hungry."
+        ]
+      },
+      {
+        "action": "water",
+        "meaning": "물",
+        "lines": [
+          "Water!",
+          "Some water!",
+          "Have some water.",
+          "Have some cool water, Puppy.",
+          "Have some water because you ran so far."
+        ]
+      },
+      {
+        "action": "carrot",
+        "meaning": "당근",
+        "lines": [
+          "Carrot!",
+          "A carrot!",
+          "Have a carrot.",
+          "Have a crunchy carrot, Bunny.",
+          "You can have this carrot if you like."
+        ]
+      },
+      {
+        "action": "bread",
+        "meaning": "빵",
+        "lines": [
+          "Bread!",
+          "Some bread!",
+          "Have some bread.",
+          "Have some fresh bread, Unicorn.",
+          "We can share this bread with our friends."
+        ]
+      },
+      {
+        "action": "berries",
+        "meaning": "산딸기",
+        "lines": [
+          "Berries!",
+          "Some berries!",
+          "Have some berries.",
+          "Have some sweet berries, Bunny.",
+          "I saved some sweet berries for you, Bunny."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "title": "Kitten in the Mist",
+    "ko": "안개 속 아기 고양이를 찾아요",
+    "place": "moon",
+    "guide": "kitten",
+    "start": "It's getting dark. Can you find Kitten?",
+    "end": "Kitten is safe! What's inside that tiny bag?",
+    "timed": true,
+    "cards": [
+      {
+        "action": "light",
+        "meaning": "불빛",
+        "lines": [
+          "Light!",
+          "More light, please.",
+          "We need some light.",
+          "We need a little more light.",
+          "We need more light so we can see."
+        ]
+      },
+      {
+        "action": "behind",
+        "meaning": "나무 뒤에",
+        "lines": [
+          "Tree!",
+          "Behind the tree!",
+          "Look behind the tree.",
+          "Look behind the tall tree.",
+          "Look behind the tree and listen for Kitten."
+        ]
+      },
+      {
+        "action": "rock",
+        "meaning": "바위",
+        "lines": [
+          "Rock!",
+          "By the rock!",
+          "Look by the rock.",
+          "Look by the big rock.",
+          "Look by the rock where the flowers grow."
+        ]
+      },
+      {
+        "action": "kitten",
+        "meaning": "아기 고양이",
+        "lines": [
+          "Kitten!",
+          "Come, Kitten!",
+          "I found Kitten!",
+          "I found the little kitten!",
+          "I found the kitten hiding in the woods!"
+        ]
+      },
+      {
+        "action": "moon",
+        "meaning": "달",
+        "lines": [
+          "Moon!",
+          "Shine, Moon!",
+          "I see the moon.",
+          "I see the bright moon.",
+          "I see the moon shining through the trees."
+        ]
+      },
+      {
+        "action": "under",
+        "meaning": "꽃 아래에",
+        "lines": [
+          "Flower!",
+          "Under the flower!",
+          "Look under the flower.",
+          "Look under the pink flower.",
+          "Look under the flower to find a clue."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bloom",
+    "title": "The Friendship Garden",
+    "ko": "함께 마법의 정원을 키워요",
+    "place": "bloom",
+    "guide": "kitten",
+    "start": "Kitten brought us a seed! Can we help it grow?",
+    "end": "Our garden is in bloom! We grew it together!",
+    "timed": false,
+    "cards": [
+      {
+        "action": "seed",
+        "meaning": "씨앗",
+        "lines": [
+          "Seed!",
+          "Plant the seed!",
+          "Let's plant a seed.",
+          "Let's plant a tiny seed.",
+          "Let's plant a seed and watch it grow."
+        ]
+      },
+      {
+        "action": "pour",
+        "meaning": "물을 붓다",
+        "lines": [
+          "Water!",
+          "More water, please.",
+          "I can pour water.",
+          "I can pour some water.",
+          "I can pour water to help it grow."
+        ]
+      },
+      {
+        "action": "sun",
+        "meaning": "햇빛",
+        "lines": [
+          "Sun!",
+          "Shine, Sun!",
+          "We need the sun.",
+          "We need the warm sun.",
+          "We need the sun to help our garden grow."
+        ]
+      },
+      {
+        "action": "grow",
+        "meaning": "꽃이 자라다",
+        "lines": [
+          "Flower!",
+          "Grow, flower!",
+          "The flower is growing.",
+          "Our little flower is growing.",
+          "Our flower is growing because we helped it."
+        ]
+      },
+      {
+        "action": "rain",
+        "meaning": "비",
+        "lines": [
+          "Rain!",
+          "More rain, please.",
+          "We need some rain.",
+          "We need a little rain.",
+          "We need a little rain to help it grow."
+        ]
+      },
+      {
+        "action": "arch",
+        "meaning": "무지개",
+        "lines": [
+          "Rainbow!",
+          "A rainbow!",
+          "Here comes a rainbow!",
+          "A rainbow lights up the sky.",
+          "A rainbow comes out when the rain stops."
+        ]
+      }
+    ]
+  }
+]

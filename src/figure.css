@@ -1,0 +1,98 @@
+.stage-frame .figure {
+  position: absolute;
+  inset: 0;
+}
+.stage-frame .body {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.stage-frame .layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.accessory {
+  position: absolute;
+  height: auto;
+  pointer-events: none;
+}
+.accessory.glyph {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
+}
+.accessory.glyph {
+  font-size: clamp(30px, 11vw, 56px);
+  line-height: 1;
+  text-align: center;
+}
+.glint {
+  animation: glint 1.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@keyframes glint {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+.magic {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+.magic span {
+  position: absolute;
+  font-size: 22px;
+  animation: twinkle 2.1s ease-in-out infinite;
+}
+.magic-sparkles span {
+  color: #fff6b0;
+  text-shadow: 0 0 8px #ffe45c;
+}
+.magic-hearts span {
+  color: #ff6fa0;
+  text-shadow: 0 0 8px #ffffff;
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.5) translateY(6px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) translateY(-6px);
+  }
+}
+.rainbow-light {
+  background: linear-gradient(
+    120deg,
+    #ff6b6b55,
+    #ffa94d55,
+    #ffe06655,
+    #69db7c55,
+    #4dabf755,
+    #b197fc55,
+    #ff6b6b55
+  );
+  background-size: 300% 300%;
+  mix-blend-mode: screen;
+  animation: sweep 5s linear infinite;
+}
+@keyframes sweep {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}

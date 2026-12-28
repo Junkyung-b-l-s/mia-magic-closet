@@ -1,0 +1,153 @@
+{
+  "input": "Packaged synthetic adventure lessons, default speed, scene grammar, no retry",
+  "levels": [
+    {
+      "total": 429,
+      "recognized": 429,
+      "match": 429,
+      "exact": 427
+    },
+    {
+      "total": 1716,
+      "recognized": 1711,
+      "match": 1707,
+      "exact": 1707
+    },
+    {
+      "total": 1716,
+      "recognized": 1710,
+      "match": 1698,
+      "exact": 1700
+    },
+    {
+      "total": 1716,
+      "recognized": 1710,
+      "match": 1698,
+      "exact": 1698
+    },
+    {
+      "total": 1716,
+      "recognized": 1711,
+      "match": 1698,
+      "exact": 1699
+    }
+  ],
+  "total": {
+    "total": 7293,
+    "recognized": 7271,
+    "match": 7230,
+    "exact": 7231
+  },
+  "missedTarget": [
+    {
+      "clip": "trail-bloom-seed-4-v2",
+      "script": "Can you help me plant the seed?",
+      "heard": "can you help me plant this seed"
+    },
+    {
+      "clip": "trail-bloom-seed-4-v4",
+      "script": "The seed will need some water to grow.",
+      "heard": "this seed will need some water to grow"
+    },
+    {
+      "clip": "trail-camp-camp-eagle-3-v4",
+      "script": "There is an eagle nearby.",
+      "heard": "there isn't eagle nearby"
+    },
+    {
+      "clip": "trail-clinic-clinic-soap-3",
+      "script": "Can I have some soap?",
+      "heard": "can i have some so"
+    },
+    {
+      "clip": "trail-ocean-ocean-duck-2-v4",
+      "script": "There is a duck.",
+      "heard": "there isn't"
+    },
+    {
+      "clip": "trail-ocean-ocean-fish-1-v3",
+      "script": "The fish over there!",
+      "heard": "the fish show over there"
+    },
+    {
+      "clip": "trail-ocean-ocean-otter-2-v4",
+      "script": "There is an otter.",
+      "heard": "there isn't otter"
+    },
+    {
+      "clip": "trail-ocean-ocean-shell-2-v4",
+      "script": "There is a shell.",
+      "heard": "there isn't a shell"
+    },
+    {
+      "clip": "trail-ocean-ocean-whale-2-v2",
+      "script": "I see a whale.",
+      "heard": "i seal whale"
+    },
+    {
+      "clip": "trail-party-party-scarf-2-v2",
+      "script": "Wear the scarf.",
+      "heard": "wear this scarf"
+    },
+    {
+      "clip": "trail-party-party-scarf-3-v2",
+      "script": "Can I try the scarf?",
+      "heard": "can i try this scarf"
+    },
+    {
+      "clip": "trail-party-party-scarf-3-v3",
+      "script": "Let's wear the scarf today.",
+      "heard": "let's wear this scarf today"
+    },
+    {
+      "clip": "trail-party-party-shirt-2-v2",
+      "script": "Wear the shirt.",
+      "heard": "wear this shirt"
+    },
+    {
+      "clip": "trail-party-party-shirt-3-v2",
+      "script": "Can I try the shirt?",
+      "heard": "can i try this shirt"
+    },
+    {
+      "clip": "trail-party-party-shirt-3-v3",
+      "script": "Let's wear the shirt today.",
+      "heard": "let's wear this shirt today"
+    },
+    {
+      "clip": "trail-party-party-shirt-4-v4",
+      "script": "Let's try the shirt on before Bunny comes.",
+      "heard": "let's try this shirt on before bunny comes"
+    },
+    {
+      "clip": "trail-river-sail-4-v2",
+      "script": "I think the sail will help us cross.",
+      "heard": "i think this sail will help us cross"
+    },
+    {
+      "clip": "trail-station-station-book-1-v3",
+      "script": "The book too!",
+      "heard": "that book too"
+    },
+    {
+      "clip": "trail-station-station-seat-1-v3",
+      "script": "The seat here!",
+      "heard": "this seat here"
+    },
+    {
+      "clip": "trail-studio-studio-scissors-4-v4",
+      "script": "I will share the scissors when you need them.",
+      "heard": "i will share these scissors when you need them"
+    },
+    {
+      "clip": "trail-treasure-treasure-gear-1-v2",
+      "script": "The gear, please!",
+      "heard": "think gear please"
+    },
+    {
+      "clip": "trail-treasure-treasure-gem-1-v4",
+      "script": "A gem for Kitten!",
+      "heard": "i gem for kitten"
+    }
+  ]
+}

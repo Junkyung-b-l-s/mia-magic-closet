@@ -1,0 +1,70 @@
+.prize {
+  position: fixed;
+  pointer-events: none;
+  width: 0;
+  height: 0;
+  z-index: 40;
+  overflow: visible;
+}
+.prize > * {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+}
+.prize .flying-gem {
+  width: 1em;
+  height: 1em;
+  filter: drop-shadow(0 0.04em 0.025em #ba5700b0) drop-shadow(0 0 0.15em #ffe347);
+}
+.star-gem {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.prize .sun-dust {
+  width: 4.8em;
+  height: 4.8em;
+  background:
+    radial-gradient(circle, #fff4b9 0%, #ffec5d87 21%, #ffbf3c00 58%),
+    repeating-conic-gradient(#fff6aacc 0deg 7deg, #ffba3c00 9deg 22deg);
+  mask-image: radial-gradient(circle, black 0% 19%, transparent 69%);
+}
+.prize .prize-spark,
+.prize .coin-shard {
+  width: 0.23em;
+  height: 0.23em;
+  background: #fff9a2;
+  clip-path: polygon(50% 0, 66% 32%, 100% 50%, 66% 65%, 50% 100%, 35% 65%, 0 50%, 35% 32%);
+}
+.prize .prize-spark:nth-child(3n) {
+  background: #ff8fc2;
+  width: 0.134em;
+  height: 0.23em;
+  clip-path: none;
+  border-radius: 29%;
+}
+.prize .prize-spark:nth-child(3n + 1) {
+  background: white;
+  width: 0.18em;
+  height: 0.18em;
+}
+.prize .coin-shard {
+  background: #fcac20;
+  width: 22px;
+  height: 22px;
+}
+.prize .prize-total {
+  transform: translate(-50%, 75%);
+  font-size: 0.38em;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: #fff;
+  font-weight: 1000;
+  text-shadow: 0 0.07em #a03755;
+  background: linear-gradient(#fd7185, #df416c);
+  box-shadow: 0 0.06em 0.1em #6c314569;
+  border-radius: 99px;
+  border: 0.073em solid white;
+  padding: 0.05em 0.32em;
+}

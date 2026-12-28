@@ -1,0 +1,342 @@
+{
+  "provider": "GPTMock",
+  "model": "gpt-6.2-sol",
+  "checked": "2026-12-26T01:56:30.270Z",
+  "graded": [
+    [
+      "single",
+      "i want #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i want the #",
+      "complete"
+    ],
+    [
+      "single",
+      "i want a #",
+      "complete"
+    ],
+    [
+      "single",
+      "i like #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i have #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i see #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i can see #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i choose #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "can i have #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i picked #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i would like #",
+      "missingArticle"
+    ],
+    [
+      "single",
+      "i really like the #",
+      "complete"
+    ],
+    [
+      "single",
+      "i love the #",
+      "complete"
+    ],
+    [
+      "single",
+      "i would love the #",
+      "complete"
+    ],
+    [
+      "single",
+      "may i have the #",
+      "complete"
+    ],
+    [
+      "single",
+      "can i get the #",
+      "complete"
+    ],
+    [
+      "single",
+      "can i pick the #",
+      "complete"
+    ],
+    [
+      "single",
+      "i like the # best",
+      "complete"
+    ],
+    [
+      "single",
+      "i like the # too",
+      "complete"
+    ],
+    [
+      "single",
+      "i the # want",
+      "wordOrder"
+    ],
+    [
+      "single",
+      "i the # like",
+      "wordOrder"
+    ],
+    [
+      "single",
+      "want the #",
+      "missingSubject"
+    ],
+    [
+      "single",
+      "i wanting the #",
+      "baseVerb"
+    ],
+    [
+      "single",
+      "i am want the #",
+      "extraVerb"
+    ],
+    [
+      "single",
+      "i wants the #",
+      "baseVerb"
+    ],
+    [
+      "single",
+      "i likes the #",
+      "baseVerb"
+    ],
+    [
+      "single",
+      "me want the #",
+      "useI"
+    ],
+    [
+      "single",
+      "i want a the #",
+      "oneArticle"
+    ],
+    [
+      "pet",
+      "there is a #",
+      "complete"
+    ],
+    [
+      "pet",
+      "there's a #",
+      "complete"
+    ],
+    [
+      "pet",
+      "look i see a #",
+      "complete"
+    ],
+    [
+      "pet",
+      "i found a #",
+      "complete"
+    ],
+    [
+      "pet",
+      "i see an #",
+      "useA"
+    ],
+    [
+      "pet",
+      "i sees a #",
+      "baseVerb"
+    ],
+    [
+      "pet",
+      "i a # see",
+      "wordOrder"
+    ],
+    [
+      "pet",
+      "i can sees a #",
+      "baseVerb"
+    ],
+    [
+      "pet",
+      "i see the # there",
+      "complete"
+    ],
+    [
+      "many",
+      "i have a #",
+      "noArticle"
+    ],
+    [
+      "many",
+      "i want a #",
+      "noArticle"
+    ],
+    [
+      "many",
+      "i like a #",
+      "noArticle"
+    ],
+    [
+      "many",
+      "i want #",
+      "complete"
+    ],
+    [
+      "many",
+      "i like #",
+      "complete"
+    ],
+    [
+      "many",
+      "i really like #",
+      "complete"
+    ],
+    [
+      "many",
+      "i would love #",
+      "complete"
+    ],
+    [
+      "many",
+      "can i get some #",
+      "complete"
+    ],
+    [
+      "many",
+      "can i have #",
+      "complete"
+    ],
+    [
+      "many",
+      "i have #",
+      "complete"
+    ],
+    [
+      "color",
+      "my @ %",
+      "addIs"
+    ],
+    [
+      "color",
+      "my @ is %",
+      "complete"
+    ],
+    [
+      "color",
+      "my @ was %",
+      "complete"
+    ],
+    [
+      "color",
+      "the @ %",
+      "addIs"
+    ],
+    [
+      "color",
+      "my @ are %",
+      "verbAgreement"
+    ],
+    [
+      "color",
+      "my @ it is %",
+      "extraIt"
+    ],
+    [
+      "color",
+      "i % want",
+      "wordOrder"
+    ],
+    [
+      "color",
+      "i want %",
+      "complete"
+    ],
+    [
+      "color",
+      "i like %",
+      "complete"
+    ],
+    [
+      "color",
+      "i like % best",
+      "complete"
+    ],
+    [
+      "color",
+      "i want the % one",
+      "complete"
+    ],
+    [
+      "color",
+      "can i have the % one",
+      "complete"
+    ],
+    [
+      "place",
+      "let's go the #",
+      "addTo"
+    ],
+    [
+      "place",
+      "let's go to #",
+      "missingArticle"
+    ],
+    [
+      "place",
+      "i want to go to #",
+      "missingArticle"
+    ],
+    [
+      "place",
+      "i want go to the #",
+      "addTo"
+    ],
+    [
+      "place",
+      "can we go to the #",
+      "complete"
+    ],
+    [
+      "place",
+      "let's go to the #",
+      "complete"
+    ],
+    [
+      "place",
+      "i want to go the #",
+      "addTo"
+    ],
+    [
+      "place",
+      "i went to the #",
+      "complete"
+    ]
+  ]
+}

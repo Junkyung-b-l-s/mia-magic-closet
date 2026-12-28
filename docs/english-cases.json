@@ -1,0 +1,295 @@
+{
+  "provider": "GPTMock",
+  "model": "gpt-6.2-sol",
+  "checked": "2026-12-26T01:32:10.947Z",
+  "checks": [
+    {
+      "target": "the blue dress",
+      "text": "Blue.",
+      "form": "word",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "Blue dress.",
+      "form": "phrase",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "Blue, please!",
+      "form": "phrase",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want blue.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want the blue dress.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want a blue dress, please.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want blue dress.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I blue want.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "My dress blue.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "My dress is blue.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "Can I have the blue dress?",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want to wear the blue dress.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "The blue one, please.",
+      "form": "phrase",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want the blue one.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "Give me the blue dress.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "It’s blue.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "I love my blue dress.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the blue dress",
+      "text": "No blue.",
+      "form": "phrase",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "I do not want the blue dress.",
+      "form": "sentence",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want pink.",
+      "form": "sentence",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want pink and blue.",
+      "form": "sentence",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "Blue or pink?",
+      "form": "phrase",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "I don't know.",
+      "form": "sentence",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want.",
+      "form": "building",
+      "matches": false
+    },
+    {
+      "target": "the blue dress",
+      "text": "I want a blueberry.",
+      "form": "sentence",
+      "matches": false
+    },
+    {
+      "target": "a bunny",
+      "text": "I see a bunny.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "a bunny",
+      "text": "I see bunny.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "a bunny",
+      "text": "Bunny!",
+      "form": "word",
+      "matches": true
+    },
+    {
+      "target": "a bunny",
+      "text": "It's a rabbit.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "a bunny",
+      "text": "I see a cat.",
+      "form": "sentence",
+      "matches": false
+    },
+    {
+      "target": "a bunny",
+      "text": "A white bunny.",
+      "form": "phrase",
+      "matches": true
+    },
+    {
+      "target": "a bunny",
+      "text": "I can see a bunny.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the beach",
+      "text": "Let's go to the beach.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the beach",
+      "text": "Go beach.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "the beach",
+      "text": "To the beach.",
+      "form": "phrase",
+      "matches": true
+    },
+    {
+      "target": "the beach",
+      "text": "Take me to the beach.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the beach",
+      "text": "I want to go to the beach.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "fairy wings",
+      "text": "I have fairy wings.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "fairy wings",
+      "text": "I have a fairy wings.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "the star wand",
+      "text": "I like the star wand.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the star wand",
+      "text": "I like star wand.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "the star wand",
+      "text": "A star wand, please.",
+      "form": "phrase",
+      "matches": true
+    },
+    {
+      "target": "the heart necklace",
+      "text": "I like the heart necklace.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "a unicorn",
+      "text": "I see an unicorn.",
+      "form": "building",
+      "matches": true
+    },
+    {
+      "target": "a unicorn",
+      "text": "I see a unicorn.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "hearts",
+      "text": "I like hearts.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "sparkles",
+      "text": "I like sparkles.",
+      "form": "sentence",
+      "matches": true
+    },
+    {
+      "target": "the gold crown",
+      "text": "My crown is gold.",
+      "form": "sentence",
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="192" height="192">
+  <defs>
+    <radialGradient id="metal" cx=".3" cy=".2" r=".85"><stop stop-color="#fffac5"/><stop offset=".5" stop-color="#ffd357"/><stop offset="1" stop-color="#df7100"/></radialGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2=".56" y2="1"><stop stop-color="#ffc8e9"/><stop offset=".48" stop-color="#fa2888"/><stop offset="1" stop-color="#940349"/></linearGradient>
+    <circle id="pearl" cx="24" cy="6" r="3" fill="url(#metal)"/>
+  </defs>
+  <g fill="url(#metal)" stroke="#db8816" stroke-width=".7">
+    <path d="M24 2 35 10 44 24 35 39 24 46 12 39 4 24 13 9Z"/>
+    <ellipse cx="24" cy="24" rx="17" ry="20"/>
+  </g>
+  <g stroke="#f69323" stroke-width=".6">
+    <use href="#pearl"/><use href="#pearl" y="36"/><use href="#pearl" x="-14" y="18"/><use href="#pearl" x="14" y="18"/>
+    <use href="#pearl" x="10" y="5"/><use href="#pearl" x="-10" y="5"/><use href="#pearl" x="10" y="31"/><use href="#pearl" x="-10" y="31"/>
+  </g>
+  <path d="m24 9 9 7 3 9-5 10-7 4-8-5-4-10 4-9Z" fill="url(#ruby)" stroke="#fff4ae" stroke-width="2"/>
+  <path fill="#ffb5d9" d="M24 11 17 16 14 25 22 20Z"/><path fill="#8d014d" d="M34 25 30 34 24 37 27 28Z"/><path fill="#ff5aaf" d="m22 20 6-2 4 6-9 4-5-3Z"/>
+  <path fill="white" d="M17 9q1 6 6 7-5 1-6 7-1-6-6-7 5-1 6-7"/>
+</svg>
